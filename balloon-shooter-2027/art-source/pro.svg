@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="50" height="92" viewBox="0 0 50 92">
+<defs><clipPath id="c"><path id="p" d="M22 5C31 4.5 35.5 10 35 17 34.7 23 32.2 28 32.2 36 32.2 44 33.2 50 32.6 57 32 65 27 69.3 20.5 69.3 11 69 6.5 57 6.5 42 6.5 22 11 5.5 22 5Z"/></clipPath></defs>
+<g stroke="#4a0d12" stroke-linecap="round" stroke-linejoin="round">
+<path d="M26 5.5 25 1.6 27.4 3.4 29.6 2.2 30 4 33 4.2 31 6.6Z" fill="#d03737" stroke-width=".7"/>
+<use href="#p" fill="#d03737" stroke-width="1.6"/></g>
+<g clip-path="url(#c)"><path d="M5 25C8 52 15 63 34 60V72H4Z" fill="#a92430" opacity=".55"/><path d="M12.5 21C14.5 13.5 17.5 10 22 8.6" fill="none" stroke="#ff8d80" stroke-width="2.2" stroke-linecap="round"/></g>
+<ellipse cx="24.6" cy="25.6" rx="2.9" ry="3.9" fill="#fff"/><ellipse cx="30.4" cy="25.8" rx="2.5" ry="3.6" fill="#fff"/>
+<circle cx="26" cy="26" r="1.5" fill="#120406"/><circle cx="31.5" cy="26.2" r="1.4" fill="#120406"/>
+<path d="M21.2 20.8 27.2 23.6M33.8 20.9 28.9 23.6" stroke="#2a060a" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M27.3 32.2Q29.6 30.4 32 31.6" fill="none" stroke="#4a0d12" stroke-width="1" stroke-linecap="round"/>
+<g stroke="#26262b" stroke-width=".6" stroke-linejoin="round">
+<path d="M34 36.3H46V38.2H34Z" fill="#55555c"/><path d="M45.6 35.8H49.4V38.5H45.6Z" fill="#b4b4ba"/>
+<path d="M34.6 38.2H41V40.4H34.6Z" fill="#b07f46"/><path d="M36.8 40.4H39.4L39 46.6H36.6Z" fill="#b07f46"/>
+<path d="M18.8 36.3H35V41H18.8Z" fill="#8f8f96"/><path d="M19 36.5H34.8V38.2H19Z" fill="#55555c" stroke="none"/>
+<path d="M20.6 34.9H22.8V36.3H20.6Z" fill="#b4b4ba"/><path d="M29 39.4H33V53H29Z" fill="#a0a0a6"/><path d="M31.8 39.8V52.6" stroke="#d4d4d8" stroke-width=".8"/></g>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M11.8 40C13 44.5 17 46 20.5 45.4 23.5 45 25.5 43.4 27.4 42.6" stroke="#4a0d12" stroke-width="4"/><path d="M11.8 40C13 44.5 17 46 20.5 45.4 23.5 45 25.5 43.4 27.4 42.6" stroke="#dd4a48" stroke-width="2.7"/>
+<path d="M34 44.2 37.4 43.2 41 43" stroke="#4a0d12" stroke-width="3.8"/><path d="M34 44.2 37.4 43.2 41 43" stroke="#dd4a48" stroke-width="2.5"/></g>
+</svg>

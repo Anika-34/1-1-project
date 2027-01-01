@@ -1,0 +1,5 @@
+# Built files and personal scores
+*.exe
+*.zip
+*.o
+scores.txt
